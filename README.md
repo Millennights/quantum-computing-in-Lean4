@@ -25,11 +25,6 @@ Quantum-computing-in-Lean4 has formally verified some quantum algorithms includi
 AI tools have assisted with proving process. Domain contributors remain responsible for reviewing definitions and proofs.
 
 
-## Contributors (alphabetical by surname)
-
-**Contributors** :
-
-
 ## References
 
 - Hidary, J. D. (2021). *Quantum Computing: An Applied Approach* (2nd ed.). Springer. Integrates foundations with practical coding approaches.
