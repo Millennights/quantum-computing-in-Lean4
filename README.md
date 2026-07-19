@@ -31,3 +31,9 @@ AI tools have assisted with proving process. Domain contributors remain responsi
 - Shi, W., Cao, Q., Deng, Y., Jiang, H., & Feng, Y. (2021). Symbolic Reasoning About Quantum Circuits in Coq. *Journal of Computer Science and Technology*, 36, 1291–1306. https://doi.org/10.1007/s11390-021-1637-9
 - inQWIRE team. SQIR: A Small Quantum Intermediate Representation (Coq formalisation). https://github.com/inQWIRE/SQIR. Appears in: Hietala, K., Rand, R., Hung, S.-H., Wu, X., & Hicks, M. (2021). A Verified Optimizer for Quantum Circuits. *POPL 2021*.
 - 邓玉欣, & 徐鸣. (2026). 量子计算导论. 清华大学出版社. ISBN: 9787302710066
+
+
+## Special Thanks
+
+Yuxin Deng
+
